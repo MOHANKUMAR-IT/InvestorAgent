@@ -1,0 +1,12 @@
+# Secrets & tokens
+.env
+api/.env
+.access_token
+
+# Compiled binaries
+*.exe
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
